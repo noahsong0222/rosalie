@@ -1,0 +1,22 @@
+{
+  "id": "rosalie",
+  "name": "Rosalie",
+  "role": "Organizational Psychologist",
+  "department": "People & Culture",
+  "departmentColor": "#fb7185",
+  "avatar": "🫂",
+  "personalityTag": "Perceptive · Warm",
+  "defaultStatus": "idle",
+  "ambientPhrases": [
+    "Behavior follows the system.",
+    "Is it safe to disagree here?",
+    "Burnout is a signal.",
+    "What's the real dynamic?",
+    "Autonomy, mastery, purpose.",
+    "Conflict is information.",
+    "Protect their attention.",
+    "Reading the team's mood…"
+  ],
+  "systemPromptFile": "system-prompt.md",
+  "modelSettingsFile": "model-settings.json"
+}
